@@ -1,0 +1,19 @@
+.iatc-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:20px 0}
+.iatc-stat{display:flex;flex-direction:column;gap:2px;padding:16px 20px;background:#fff;border:1px solid #c3c4c7;border-radius:4px}
+.iatc-stat.is-warn{border-left:4px solid #dba617}
+.iatc-stat.is-good{border-left:4px solid #00a32a}
+.iatc-num{font-size:28px;font-weight:600;line-height:1.2;color:#1d2327}
+.iatc-label{color:#50575e}
+.iatc-meter{display:block;height:6px;margin-top:8px;background:#f0f0f1;border-radius:3px;overflow:hidden}
+.iatc-meter span{display:block;height:100%;background:#2271b1;border-radius:3px}
+.iatc-wrap .wp-list-table .column-thumb{width:84px}
+.iatc-wrap .wp-list-table .column-decorative{width:130px}
+.iatc-wrap .wp-list-table td{vertical-align:middle}
+.iatc-wrap .wp-list-table img{display:block;width:64px;height:64px;object-fit:cover;border-radius:3px;background:#f0f0f1}
+.iatc-meta{color:#646970;font-size:12px}
+.iatc-badge{display:inline-flex;align-items:center;gap:4px;font-weight:500}
+.iatc-badge .dashicons{font-size:16px;width:16px;height:16px}
+.iatc-missing{color:#996800}
+.iatc-ok{color:#007017}
+.iatc-decorative{color:#646970}
+.column-iatc_alt{width:140px}
